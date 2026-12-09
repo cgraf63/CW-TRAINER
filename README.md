@@ -27,6 +27,8 @@ Der Fortschritt wird nur im Browser dieses Geräts gespeichert (localStorage).
 
 ## Firmware T-Embed
 
+Bezugsquelle: [LilyGO T-Embed Black ESP32-S3 with Encoder and Display](https://www.bastelgarage.ch/lilygo-t-embed-black-esp32-s3-with-encoder-and-display) (Bastelgarage.ch)
+
 ### Anschluss
 
 3,5-mm-Stereobuchse an den 2x4-Header:
